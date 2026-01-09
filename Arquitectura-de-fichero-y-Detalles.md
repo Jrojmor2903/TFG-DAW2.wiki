@@ -1,4 +1,4 @@
-## 16. Arquitectura de Ficheros
+## 1. Arquitectura de Ficheros
 <details>
 <summary><b>Arbol de ficheros</b></summary>
 
@@ -12,21 +12,18 @@
 
 ---
 
-## 17. Detalles Técnicos Relevantes
+## 2. Detalles Técnicos Relevantes
 
-### 17.1 Centralización de Endpoints
+### 2.1 Centralización de Endpoints
 
-### 17.2 Persistencia de Datos
+### 2.2 Persistencia de Datos
 
-### 17.3 Fetching de Datos
+### 2.3 Fetching de Datos
 
-### 17.4 Actualización en Tiempo Real
+### 2.4 Actualización en Tiempo Real
 
-### 17.5 Autenticación y Seguridad
+### 2.5 Autenticación y Seguridad
 
-### 17.6 Gestión de Imágenes
+### 2.6 Gestión de Imágenes
 
 ---
-
-
-
