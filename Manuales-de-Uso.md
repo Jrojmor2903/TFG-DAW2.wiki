@@ -1,6 +1,6 @@
-## 12. Manual de Usuario
+## 1. Manual de Usuario
 
-### 12.1 Manual en Formato Texto
+### 1.1 Manual en Formato Texto
 
-### 12.2 Manual en Formato Vídeo
+### 1.2 Manual en Formato Vídeo
 
