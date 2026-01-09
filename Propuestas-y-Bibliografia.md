@@ -1,5 +1,5 @@
-## 19. Mejoras y Propuestas Futuras
+## 1. Mejoras y Propuestas Futuras
 
 ---
 
-## 20. Bibliografía y Recursos
+## 2. Bibliografía y Recursos
