@@ -4,9 +4,9 @@
 
 | Componente | Descripción | Enlace |
 |:----------:|-------------|--------|
-| FrontEnd | Interfaz del juego | [Ver carpeta](../frontend) |
-| BackEnd | Lógica del sistema | [Ver carpeta](../backend) |
-| Docker | Configuración del contenedor | [Ver carpeta](../docker) |
+| FrontEnd | Interfaz del juego | [Ver carpeta](../tree/main/frontend) |
+| BackEnd | Lógica del sistema | [Ver carpeta](../tree/main/backend) |
+| Docker | Configuración del contenedor | [Ver carpeta](../tree/main/docker) |
 
 </details>
 
