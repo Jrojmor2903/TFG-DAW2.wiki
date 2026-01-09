@@ -1,6 +1,6 @@
 ## 16. Arquitectura de Ficheros
 <details>
-<summary>Arbol de ficheros</summary>
+<summary><b>Arbol de ficheros</b></summary>
 
 | Componente | Descripción | Enlace |
 |:----------:|-------------|--------|
@@ -9,12 +9,6 @@
 | Docker | Configuración del contenedor | [Ver carpeta](../tree/main/docker) |
 
 </details>
-
-
-
-
-
-
 
 ---
 
