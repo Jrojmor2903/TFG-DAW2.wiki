@@ -1,6 +1,6 @@
-## 18. Bitácora del Proyecto
+## 1. Bitácora del Proyecto
 
-### 18.1 Incidencias y Soluciones
+### 1.1 Incidencias y Soluciones
 
-### 18.2 Planificación y Seguimiento
+### 1.2 Planificación y Seguimiento
 
