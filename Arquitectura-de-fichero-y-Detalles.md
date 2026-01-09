@@ -1,4 +1,20 @@
 ## 16. Arquitectura de Ficheros
+<details>
+<summary>Arbol de ficheros</summary>
+
+| Componente | Descripción | Enlace |
+|:----------:|-------------|--------|
+| FrontEnd | Interfaz del juego | [Ver carpeta](../frontend) |
+| BackEnd | Lógica del sistema | [Ver carpeta](../backend) |
+| Docker | Configuración del contenedor | [Ver carpeta](../docker) |
+
+</details>
+
+
+
+
+
+
 
 ---
 
