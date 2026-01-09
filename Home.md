@@ -19,7 +19,7 @@ El sistema está diseñado de forma modular y documentado para facilitar su mant
 ## 5. Contenidos de la Wiki
 A continuación se describen las secciones disponibles en esta wiki:
 
-- [Arquitectura de fichero y detalles](Arquitectura-de-fichero-y-Detalles-Tecnicos)
+- [Arquitectura de fichero y detalles](Arquitectura-de-fichero-y-Detalles-Técnicos)
 - [Arquitecturas y tecnologías](Arquitecturas-y-Tecnologías)
 - [Bitácora del proyecto](Bitácora-del-Proyecto)
 - [Casos de uso y diseño de interfaz](Casos-de-Uso-y-Diseño-de-interfaz)
