@@ -2,7 +2,7 @@
 
 ## 📚 Navegación de la Wiki
 
-- 🏠 [Inicio](Inicio)
+- 🏠 [Inicio](Home)
 - 🗂️ [Arquitectura de fichero y detalles](Arquitectura-de-fichero-y-Detalles)
 - 🧱 [Arquitecturas y tecnologías](Arquitecturas-y-Tecnologías)
 - 📝 [Bitácora del proyecto](Bitácora-del-Proyecto)
