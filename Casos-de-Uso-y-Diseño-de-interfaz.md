@@ -1,11 +1,11 @@
-## 5. Casos de Uso del Proyecto
+## 1. Casos de Uso del Proyecto
 
-### 5.1 Tipo de Proyecto
+### 1.1 Tipo de Proyecto
 - Gestión de negocio específico
 - Gestión general
 - Plataforma de videojuegos
 
-### 5.2 Módulos Principales
+### 1.2 Módulos Principales
 - Perfil de usuario
 - Historiales
 - Panel de administración
@@ -13,14 +13,14 @@
 
 ---
 
-## 6. Diseño de Interfaces Web
+## 2. Diseño de Interfaces Web
 
-### 6.1 Prototipado
+### 2.1 Prototipado
 - Enlace a prototipo
 - Nivel de fidelidad
 - Interacciones entre vistas
 
-### 6.2 Maquetación y Estilos
+### 2.2 Maquetación y Estilos
 - Metodología CSS
 - Responsive design
 - Accesibilidad
