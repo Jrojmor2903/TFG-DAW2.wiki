@@ -1,14 +1,14 @@
 ---
 
-## 13. Prototipado en Figma
+## 1. Prototipado en Figma
 
 ---
 
-## 14. Documentación Técnica
+## 2. Documentación Técnica
 
-### 14.1 Librerías y Herramientas Usadas
+### 2.1 Librerías y Herramientas Usadas
 
-### 14.2 Uso de Cada Tecnología
+### 2.2 Uso de Cada Tecnología
 
 ---
 
