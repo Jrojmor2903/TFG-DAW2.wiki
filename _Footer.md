@@ -11,7 +11,7 @@
 - ⚙️ [Funcionalidades del sistema](Funcionalidades-del-Sistema)
 - 📖 [Manuales de uso](Manuales-de-Uso)
 - 📚 [Propuestas y bibliografía](Propuestas-y-Bibliografia)
-- 🎨 [Prototipo en Figma y documentación](Prototipo-en-Figma-y-Documentacion)
+- 🎨 [Prototipo en Figma y documentación](Prototipo-en-Figma-y-Documentación)
 
 ---
 
