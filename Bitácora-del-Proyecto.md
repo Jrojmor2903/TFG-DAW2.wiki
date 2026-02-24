@@ -12,6 +12,10 @@
 
 > Crear los controladores, las request y el middleware y empezar a crear la api y el panel de administración
 
-#### Enero 5 a Febrero 12
+#### Enero 5 a Febrero 27
 
 > Terminar el panel de administración y la api, seguir haciendo la fidelidad alta y empezar REACT
+
+#### Febrero 27 a Marzo 15
+
+> Tener las vistas de React maquetadas y empezar con la funcionalidad
