@@ -18,4 +18,8 @@
 
 #### Febrero 27 a Marzo 15
 
-> Tener las vistas de React maquetadas y empezar con la funcionalidad
+> Empezar React, configurar llamadas al api, hacer login y contexto de usuario
+
+#### Marzo 15 a Abril
+
+> Maquetar la página con tailwind y empezar a hacer el juego en si.
