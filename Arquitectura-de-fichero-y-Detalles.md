@@ -1,14 +1,42 @@
-## 1. Arquitectura de Ficheros
+# 1. Arquitectura de Ficheros
+
+La aplicación está dividida en varias capas independientes para facilitar el mantenimiento, la escalabilidad y la separación de responsabilidades.
+
 <details>
-<summary><b>Arbol de ficheros</b></summary>
+<summary><b>Árbol de ficheros</b></summary>
 
 | Componente | Descripción | Enlace |
-|:----------:|-------------|--------|
-| FrontEnd | Interfaz del juego | [Ver carpeta](../tree/main/frontend) |
-| BackEnd | Lógica del sistema | [Ver carpeta](../tree/main/backend) |
-| Docker | Configuración del contenedor | [Ver carpeta](../tree/main/docker) |
+|---|---|---|
+| `frontend` | Interfaz gráfica del videojuego desarrollada en React | [Ver carpeta](../tree/main/frontend) |
+| `backend` | API REST y lógica del sistema desarrollada en Laravel | [Ver carpeta](../tree/main/backend) |
+| `docker` | Configuración de contenedores y entorno de desarrollo | [Ver carpeta](../tree/main/docker) |
 
 </details>
+
+---
+
+## 1.1 Estructura General
+
+El proyecto sigue una arquitectura cliente-servidor separando frontend y backend en módulos independientes.
+
+### Componentes principales
+
+- **Frontend**
+  - Interfaz de usuario
+  - Renderizado del juego
+  - Gestión de estados
+  - Comunicación con API
+
+- **Backend**
+  - Lógica de negocio
+  - Autenticación
+  - Gestión de base de datos
+  - Sistema de permisos
+
+- **Docker**
+  - Contenedores de desarrollo
+  - Configuración del entorno
+  - Servicios auxiliares
 
 ---
 
