@@ -2,6 +2,10 @@
 
 ### 1.1 Incidencias y Soluciones
 
+## 1. Bitácora del Proyecto
+
+### 1.1 Incidencias y Soluciones
+
 ### 1.2 Planificación y Seguimiento
 
 #### Enero 22 a enero 29
@@ -23,3 +27,4 @@
 #### Marzo 15 a Abril
 
 > Maquetar la página con tailwind y empezar a hacer el juego en si.
+
