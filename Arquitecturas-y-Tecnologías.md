@@ -46,7 +46,7 @@ El backend funciona como una API REST encargada de la lógica de negocio, autent
 
 ### Base de datos
 
-- MySQL
+- Supabase
 
 ### ORM
 
@@ -88,8 +88,9 @@ El proyecto está preparado para ejecutarse mediante contenedores Docker facilit
 | `Docker` | Contenedorización |
 | `Docker Compose` | Orquestación de servicios |
 | `Nginx` | Servidor web |
-| `MySQL Container` | Base de datos |
-| `Ngrok` | Proveedor de url Pública |
+| `Supabase` | Base de datos |
+| `Vercel` | Despliegue de FrontEnd |
+| `Render` | Despliegue de BackEnd |
 
 ### Contenedores
 
@@ -99,7 +100,7 @@ El sistema utiliza varios contenedores independientes:
 - Backend Laravel
 - Base de datos MySQL
 - Servidor Nginx
-- Ngrok
+
 
 ### Ventajas del despliegue
 
