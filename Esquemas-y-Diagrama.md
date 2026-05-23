@@ -3,7 +3,7 @@
 <img width="1571" height="793" alt="supabase-schema" src="https://github.com/user-attachments/assets/9c4be7dc-6e98-4af4-a9e4-943fe67555c0" />
 
 
-** Modo texto
+## Modo texto
 
 ## Table `asignaciones`
 
