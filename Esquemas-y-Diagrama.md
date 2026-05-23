@@ -1,6 +1,6 @@
 # 1. Esquema de Base de Datos
 
-![Diagrama ER](https://github.com/user-attachments/assets/97917d70-241b-4f8f-8eaf-d0c3dd67af5b)
+<img width="1571" height="793" alt="supabase-schema" src="https://github.com/user-attachments/assets/9c4be7dc-6e98-4af4-a9e4-943fe67555c0" />
 
 ---
 
