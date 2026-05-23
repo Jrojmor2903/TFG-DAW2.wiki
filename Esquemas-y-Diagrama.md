@@ -2,6 +2,306 @@
 
 <img width="1571" height="793" alt="supabase-schema" src="https://github.com/user-attachments/assets/9c4be7dc-6e98-4af4-a9e4-943fe67555c0" />
 
+
+** Modo texto
+
+## Table `asignaciones`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_user` | `int8` |  |
+| `id_rol` | `int8` |  |
+
+## Table `autorizaciones`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_rol` | `int8` |  |
+| `id_permiso` | `int8` |  |
+
+## Table `cache`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `key` | `varchar` | Primary |
+| `value` | `text` |  |
+| `expiration` | `int4` |  |
+
+## Table `cache_locks`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `key` | `varchar` | Primary |
+| `owner` | `varchar` |  |
+| `expiration` | `int4` |  |
+
+## Table `enemigos`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `nombre` | `varchar` |  |
+| `vida` | `int4` |  |
+| `daño` | `int4` |  |
+| `puntos` | `int4` |  |
+| `imagen_url` | `varchar` |  Nullable |
+| `creado_por` | `int8` |  Nullable |
+
+## Table `escalados`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_nivel` | `int8` |  |
+| `id_enemigo` | `int8` |  |
+| `cantidad` | `int4` |  |
+
+## Table `failed_jobs`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `uuid` | `varchar` |  Unique |
+| `connection` | `text` |  |
+| `queue` | `text` |  |
+| `payload` | `text` |  |
+| `exception` | `text` |  |
+| `failed_at` | `timestamp` |  |
+
+## Table `flotas`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `user_id` | `int8` |  |
+| `nave_id` | `int8` |  |
+
+## Table `job_batches`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `varchar` | Primary |
+| `name` | `varchar` |  |
+| `total_jobs` | `int4` |  |
+| `pending_jobs` | `int4` |  |
+| `failed_jobs` | `int4` |  |
+| `failed_job_ids` | `text` |  |
+| `options` | `text` |  Nullable |
+| `cancelled_at` | `int4` |  Nullable |
+| `created_at` | `int4` |  |
+| `finished_at` | `int4` |  Nullable |
+
+## Table `jobs`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `queue` | `varchar` |  |
+| `payload` | `text` |  |
+| `attempts` | `int2` |  |
+| `reserved_at` | `int4` |  Nullable |
+| `available_at` | `int4` |  |
+| `created_at` | `int4` |  |
+
+## Table `logros`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `nombre` | `varchar` |  |
+| `descripcion` | `text` |  Nullable |
+| `url` | `varchar` |  Nullable |
+
+## Table `migrations`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int4` | Primary |
+| `migration` | `varchar` |  |
+| `batch` | `int4` |  |
+
+## Table `naves`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `nombre` | `varchar` |  |
+| `vida` | `int4` |  |
+| `poder_disparo` | `int4` |  |
+| `cadencia` | `int4` |  |
+| `precio` | `int4` |  |
+| `avatar_url` | `varchar` |  Nullable |
+
+## Table `niveles`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `nombre_nivel` | `varchar` |  Unique |
+| `dificultad` | `varchar` |  |
+| `fondo_url` | `varchar` |  Nullable |
+| `tipo` | `varchar` |  |
+| `id_creador` | `int8` |  Nullable |
+
+## Table `partidas`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_usuario` | `int8` |  |
+| `puntuacion` | `int8` |  |
+| `duracion` | `time` |  |
+| `fecha_partida` | `timestamp` |  Nullable |
+
+## Table `password_reset_tokens`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `email` | `varchar` | Primary |
+| `token` | `varchar` |  |
+| `created_at` | `timestamp` |  Nullable |
+
+## Table `perfiles`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_usuario` | `int8` |  Unique |
+| `id_nave` | `int8` |  |
+| `idioma` | `varchar` |  |
+| `tema_visual` | `varchar` |  |
+
+## Table `permisos`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `nombre` | `varchar` |  |
+| `created_at` | `timestamp` |  Nullable |
+| `updated_at` | `timestamp` |  Nullable |
+
+## Table `personal_access_tokens`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `tokenable_type` | `varchar` |  |
+| `tokenable_id` | `int8` |  |
+| `name` | `text` |  |
+| `token` | `varchar` |  Unique |
+| `abilities` | `text` |  Nullable |
+| `last_used_at` | `timestamp` |  Nullable |
+| `expires_at` | `timestamp` |  Nullable |
+| `created_at` | `timestamp` |  Nullable |
+| `updated_at` | `timestamp` |  Nullable |
+
+## Table `progresos`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_usuario` | `int8` |  |
+| `id_logro` | `int8` |  |
+| `fecha_obtenido` | `timestamp` |  |
+
+## Table `rankings`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `id_usuario` | `int8` |  |
+| `puntuacion` | `int8` |  |
+| `fecha_partida` | `timestamp` |  Nullable |
+
+## Table `roles`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `nombre` | `varchar` |  |
+| `slug` | `varchar` |  Unique |
+| `created_at` | `timestamp` |  Nullable |
+| `updated_at` | `timestamp` |  Nullable |
+
+## Table `sessions`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `varchar` | Primary |
+| `user_id` | `int8` |  Nullable |
+| `ip_address` | `varchar` |  Nullable |
+| `user_agent` | `text` |  Nullable |
+| `payload` | `text` |  |
+| `last_activity` | `int4` |  |
+
+## Table `users`
+
+### Columns
+
+| Name | Type | Constraints |
+|------|------|-------------|
+| `id` | `int8` | Primary |
+| `name` | `varchar` |  |
+| `email` | `varchar` |  Unique |
+| `email_verified_at` | `timestamp` |  Nullable |
+| `password` | `varchar` |  |
+| `remember_token` | `varchar` |  Nullable |
+| `created_at` | `timestamp` |  Nullable |
+| `updated_at` | `timestamp` |  Nullable |
+| `avatar_url` | `varchar` |  Nullable |
+| `nivel_actual` | `int4` |  |
+| `deleted_at` | `timestamp` |  Nullable |
+
+
+
 ---
 
 # 1.1 Diagrama Entidad-Relación
