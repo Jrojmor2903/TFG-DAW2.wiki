@@ -238,6 +238,8 @@ La interfaz se adapta a distintos tamaños de pantalla.
 
 ## 1.2 Manual en Formato Vídeo
 
+[Video Manual](https://youtu.be/hhsY-UWk_lg)
+
 El proyecto incluye un manual en formato vídeo donde se muestra el funcionamiento general de la aplicación y las principales funcionalidades disponibles para el usuario.
 
 ### Contenido del vídeo
