@@ -4,24 +4,32 @@ El proyecto ha sido diseñado de forma modular permitiendo añadir nuevas funcio
 
 ---
 
-## 1.1 Nuevos Modos de Juego
+# 1.1 Nuevos Modos de Juego
 
-### Implementación del modo infinito
+## Implementación del modo infinito
 
 Actualmente el modo infinito se encuentra en desarrollo.
 
-#### Objetivos
+### Objetivos
 
 - Generación infinita de oleadas
 - Escalado dinámico de dificultad
 - Incremento progresivo de velocidad y enemigos
 - Sistema de récords independiente
 
+### Funcionalidades pendientes
+
+- Desarrollo de la lógica principal del modo infinito
+- Implementación de eventos para el desbloqueo automático de niveles
+- Creación del sistema de registro de rankings exclusivo del modo infinito
+- Persistencia de puntuaciones máximas por usuario
+- Balanceo dinámico de dificultad según progreso del jugador
+
 ---
 
-## 1.2 Mejora del Sistema de Niveles
+# 1.2 Mejora del Sistema de Niveles
 
-### Editor avanzado de niveles
+## Editor avanzado de niveles
 
 Ampliar el creador de niveles permitiendo:
 
@@ -33,9 +41,9 @@ Ampliar el creador de niveles permitiendo:
 
 ---
 
-## 1.3 Sistema Online
+# 1.3 Sistema Online
 
-### Funcionalidades multijugador
+## Funcionalidades multijugador
 
 Posible implementación futura de:
 
@@ -46,9 +54,9 @@ Posible implementación futura de:
 
 ---
 
-## 1.4 Mejoras Visuales
+# 1.4 Mejoras Visuales
 
-### Apartado gráfico
+## Apartado gráfico
 
 - Nuevas animaciones
 - Efectos visuales avanzados
@@ -58,9 +66,9 @@ Posible implementación futura de:
 
 ---
 
-## 1.5 Sistema de Logros
+# 1.5 Sistema de Logros
 
-### Expansión del sistema
+## Expansión del sistema
 
 - Nuevos logros desbloqueables
 - Recompensas especiales
@@ -69,9 +77,9 @@ Posible implementación futura de:
 
 ---
 
-## 1.6 Optimización y Rendimiento
+# 1.6 Optimización y Rendimiento
 
-### Mejoras técnicas
+## Mejoras técnicas
 
 - Optimización de consultas SQL
 - Caché de datos
@@ -81,9 +89,9 @@ Posible implementación futura de:
 
 ---
 
-## 1.7 Seguridad
+# 1.7 Seguridad
 
-### Mejoras de seguridad futuras
+## Mejoras de seguridad futuras
 
 - Doble factor de autenticación
 - Protección anti spam
@@ -96,7 +104,7 @@ Posible implementación futura de:
 
 ---
 
-## 2.1 Tecnologías Utilizadas
+# 2.1 Tecnologías Utilizadas
 
 | Tecnología | Enlace |
 |---|---|
@@ -110,7 +118,7 @@ Posible implementación futura de:
 
 ---
 
-## 2.2 Documentación Oficial
+# 2.2 Documentación Oficial
 
 | Recurso | Descripción |
 |---|---|
@@ -121,7 +129,7 @@ Posible implementación futura de:
 
 ---
 
-## 2.3 Recursos de Aprendizaje
+# 2.3 Recursos de Aprendizaje
 
 Durante el desarrollo del proyecto se consultaron distintos recursos:
 
@@ -134,7 +142,7 @@ Durante el desarrollo del proyecto se consultaron distintos recursos:
 
 ---
 
-## 2.4 Herramientas de Desarrollo
+# 2.4 Herramientas de Desarrollo
 
 | Herramienta | Uso |
 |---|---|
@@ -145,16 +153,16 @@ Durante el desarrollo del proyecto se consultaron distintos recursos:
 
 ---
 
-## 2.5 Recursos Multimedia
+# 2.5 Recursos Multimedia
 
-### Recursos gráficos
+## Recursos gráficos
 
 - Sprites
 - Iconos
 - Fondos
 - Assets visuales
 
-### Recursos de audio
+## Recursos de audio
 
 - Música
 - Efectos de sonido
